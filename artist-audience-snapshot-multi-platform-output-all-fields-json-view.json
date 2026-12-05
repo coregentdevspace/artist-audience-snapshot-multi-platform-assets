@@ -1,0 +1,4165 @@
+[
+  {
+    "schemaVersion": "1.0",
+    "artistKey": "mbid:b8a7c51f-362c-4dcb-a259-bc6e0095f0a6",
+    "inputIndex": 5,
+    "inputName": "Ed Sheeran",
+    "name": "Ed Sheeran",
+    "mbid": "b8a7c51f-362c-4dcb-a259-bc6e0095f0a6",
+    "musicbrainzUrl": "https://musicbrainz.org/artist/b8a7c51f-362c-4dcb-a259-bc6e0095f0a6",
+    "matchStatus": "matched",
+    "matchMethod": "musicbrainz_name",
+    "matchConfidence": 0.9,
+    "observedAt": "2026-12-05T05:17:39.012Z",
+    "deezerFans": 20994241,
+    "youtubeSubscribers": 59300000,
+    "youtubeViews": 39198863234,
+    "youtubeVideos": 795,
+    "instagramFollowers": 46768191,
+    "tiktokFollowers": 18041037,
+    "tiktokLikes": 279229620,
+    "tiktokVideos": 307,
+    "deezerUrl": "https://www.deezer.com/artist/384236",
+    "youtubeUrl": "https://www.youtube.com/@edsheeran",
+    "instagramUrl": "https://www.instagram.com/teddysphotos/",
+    "tiktokUrl": "https://www.tiktok.com/@edsheeran",
+    "youtubeSubscriberPrecision": "rounded",
+    "coverage": {
+      "requested": 4,
+      "successful": 4,
+      "ambiguous": 0,
+      "notFound": 0,
+      "failed": 0
+    },
+    "coverageText": "4/4",
+    "platformStatus": {
+      "deezer": "ok",
+      "youtube": "ok",
+      "instagram": "ok",
+      "tiktok": "ok"
+    },
+    "platforms": {
+      "deezer": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.deezer.com/artist/307678801",
+          "https://www.deezer.com/artist/384236"
+        ],
+        "id": "384236",
+        "name": "Ed Sheeran",
+        "url": "https://www.deezer.com/artist/384236",
+        "alternateIds": [
+          "307678801"
+        ],
+        "metrics": {
+          "fans": 20994241,
+          "albums": 151
+        },
+        "source": "deezer_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.youtube.com/channel/UC0C-w0YjGpqDXGB8IHb662A"
+        ],
+        "id": "UC0C-w0YjGpqDXGB8IHb662A",
+        "name": "Ed Sheeran",
+        "handle": "edsheeran",
+        "url": "https://www.youtube.com/@edsheeran",
+        "subscriberPrecision": "rounded",
+        "historyAllowed": false,
+        "metrics": {
+          "subscribers": 59300000,
+          "views": 39198863234,
+          "videos": 795
+        },
+        "source": "youtube_data_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "instagram": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.instagram.com/teddysphotos/"
+        ],
+        "id": "185546187",
+        "name": "Ed Sheeran",
+        "handle": "teddysphotos",
+        "url": "https://www.instagram.com/teddysphotos/",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 46768191
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "tiktok": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.tiktok.com/@edsheeran"
+        ],
+        "id": "173245838817808384",
+        "secUid": "MS4wLjABAAAAW-m9le-3IwWQcihDj2Io53yCuEgz0wb1Np_JY3chG8vAsK_fzWmK2NWaz1nzttoD",
+        "name": "Ed Sheeran",
+        "handle": "edsheeran",
+        "url": "https://www.tiktok.com/@edsheeran",
+        "countPrecision": "exact",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 18041037,
+          "likes": 279229620,
+          "videos": 307
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "lastfm": {
+        "status": "disabled_rights",
+        "metrics": {
+          "listeners": null,
+          "scrobbles": null
+        },
+        "note": "Last.fm on hold pending commercial licensing approval (2026-12-05)"
+      }
+    },
+    "changes": {
+      "deezerFans_1d_abs": null,
+      "deezerFans_1d_pct": null,
+      "deezerFans_7d_abs": null,
+      "deezerFans_7d_pct": null,
+      "instagramFollowers_1d_abs": null,
+      "instagramFollowers_1d_pct": null,
+      "instagramFollowers_7d_abs": null,
+      "instagramFollowers_7d_pct": null,
+      "tiktokFollowers_1d_abs": null,
+      "tiktokFollowers_1d_pct": null,
+      "tiktokFollowers_7d_abs": null,
+      "tiktokFollowers_7d_pct": null
+    },
+    "comparisons": [
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 1,
+        "current": 20994241,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 7,
+        "current": 20994241,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 46768191,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 46768191,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 18041037,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 18041037,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      }
+    ],
+    "significantChanges": [],
+    "warnings": [
+      "SAME_NAME_ARTISTS_3_ON_MUSICBRAINZ_GIVE_MBID_TO_PIN",
+      "FIRST_SNAPSHOT_OR_NO_BASELINE_IN_WINDOW"
+    ],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "artistKey": "mbid:cc197bad-dc9c-440d-a5b5-d52ba2e14234",
+    "inputIndex": 1,
+    "inputName": "Coldplay",
+    "name": "Coldplay",
+    "mbid": "cc197bad-dc9c-440d-a5b5-d52ba2e14234",
+    "musicbrainzUrl": "https://musicbrainz.org/artist/cc197bad-dc9c-440d-a5b5-d52ba2e14234",
+    "matchStatus": "matched",
+    "matchMethod": "musicbrainz_name",
+    "matchConfidence": 0.9,
+    "observedAt": "2026-12-05T05:17:39.012Z",
+    "deezerFans": 18493272,
+    "youtubeSubscribers": 28700000,
+    "youtubeViews": 23958528311,
+    "youtubeVideos": 553,
+    "instagramFollowers": 28599693,
+    "tiktokFollowers": 7931185,
+    "tiktokLikes": 90722196,
+    "tiktokVideos": 397,
+    "deezerUrl": "https://www.deezer.com/artist/892",
+    "youtubeUrl": "https://www.youtube.com/@coldplay",
+    "instagramUrl": "https://www.instagram.com/coldplay/",
+    "tiktokUrl": "https://www.tiktok.com/@coldplay",
+    "youtubeSubscriberPrecision": "rounded",
+    "coverage": {
+      "requested": 4,
+      "successful": 4,
+      "ambiguous": 0,
+      "notFound": 0,
+      "failed": 0
+    },
+    "coverageText": "4/4",
+    "platformStatus": {
+      "deezer": "ok",
+      "youtube": "ok",
+      "instagram": "ok",
+      "tiktok": "ok"
+    },
+    "platforms": {
+      "deezer": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.deezer.com/artist/316813311",
+          "https://www.deezer.com/artist/892"
+        ],
+        "id": "892",
+        "name": "Coldplay",
+        "url": "https://www.deezer.com/artist/892",
+        "alternateIds": [
+          "316813311"
+        ],
+        "metrics": {
+          "fans": 18493272,
+          "albums": 124
+        },
+        "source": "deezer_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.youtube.com/channel/UCDPM_n1atn2ijUwHd0NNRQw",
+          "https://www.youtube.com/channel/UCfJOsk44wjzby9H64jDd4Nw"
+        ],
+        "id": "UCDPM_n1atn2ijUwHd0NNRQw",
+        "name": "Coldplay",
+        "handle": "coldplay",
+        "url": "https://www.youtube.com/@coldplay",
+        "subscriberPrecision": "rounded",
+        "historyAllowed": false,
+        "alternateIds": [
+          "UCfJOsk44wjzby9H64jDd4Nw"
+        ],
+        "metrics": {
+          "subscribers": 28700000,
+          "views": 23958528311,
+          "videos": 553
+        },
+        "source": "youtube_data_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "instagram": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.instagram.com/coldplay/"
+        ],
+        "id": "250131908",
+        "name": "Coldplay",
+        "handle": "coldplay",
+        "url": "https://www.instagram.com/coldplay/",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 28599693
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "tiktok": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.tiktok.com/@coldplay"
+        ],
+        "id": "6667617084942204934",
+        "secUid": "MS4wLjABAAAAzkNCR0NUtdf-Lrbbl37gWMrEYxcObUPZgP9P1C21f4Kbd7Z3MLs10_vrdS9QKmBL",
+        "name": "coldplay",
+        "handle": "coldplay",
+        "url": "https://www.tiktok.com/@coldplay",
+        "countPrecision": "exact",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 7931185,
+          "likes": 90722196,
+          "videos": 397
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "lastfm": {
+        "status": "disabled_rights",
+        "metrics": {
+          "listeners": null,
+          "scrobbles": null
+        },
+        "note": "Last.fm on hold pending commercial licensing approval (2026-12-05)"
+      }
+    },
+    "changes": {
+      "deezerFans_1d_abs": null,
+      "deezerFans_1d_pct": null,
+      "deezerFans_7d_abs": null,
+      "deezerFans_7d_pct": null,
+      "instagramFollowers_1d_abs": null,
+      "instagramFollowers_1d_pct": null,
+      "instagramFollowers_7d_abs": null,
+      "instagramFollowers_7d_pct": null,
+      "tiktokFollowers_1d_abs": null,
+      "tiktokFollowers_1d_pct": null,
+      "tiktokFollowers_7d_abs": null,
+      "tiktokFollowers_7d_pct": null
+    },
+    "comparisons": [
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 1,
+        "current": 18493272,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 7,
+        "current": 18493272,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 28599693,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 28599693,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 7931185,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 7931185,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      }
+    ],
+    "significantChanges": [],
+    "warnings": [
+      "FIRST_SNAPSHOT_OR_NO_BASELINE_IN_WINDOW"
+    ],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "artistKey": "mbid:cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493",
+    "inputIndex": 15,
+    "inputName": "Adele",
+    "name": "Adele",
+    "mbid": "cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493",
+    "musicbrainzUrl": "https://musicbrainz.org/artist/cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493",
+    "matchStatus": "matched",
+    "matchMethod": "musicbrainz_name",
+    "matchConfidence": 0.9,
+    "observedAt": "2026-12-05T05:17:39.012Z",
+    "deezerFans": 15550842,
+    "youtubeSubscribers": 33500000,
+    "youtubeViews": 19753423920,
+    "youtubeVideos": 43,
+    "instagramFollowers": 55546952,
+    "tiktokFollowers": null,
+    "tiktokLikes": null,
+    "tiktokVideos": null,
+    "deezerUrl": "https://www.deezer.com/artist/75798",
+    "youtubeUrl": "https://www.youtube.com/@adele",
+    "instagramUrl": "https://www.instagram.com/adele/",
+    "tiktokUrl": null,
+    "youtubeSubscriberPrecision": "rounded",
+    "coverage": {
+      "requested": 4,
+      "successful": 3,
+      "ambiguous": 0,
+      "notFound": 1,
+      "failed": 0
+    },
+    "coverageText": "3/4",
+    "platformStatus": {
+      "deezer": "ok",
+      "youtube": "ok",
+      "instagram": "ok",
+      "tiktok": "not_matched"
+    },
+    "platforms": {
+      "deezer": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.deezer.com/artist/75798"
+        ],
+        "id": "75798",
+        "name": "Adele",
+        "url": "https://www.deezer.com/artist/75798",
+        "metrics": {
+          "fans": 15550842,
+          "albums": 15
+        },
+        "source": "deezer_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.youtube.com/channel/UComP_epzeKzvBX156r6pm1Q",
+          "https://www.youtube.com/channel/UCsRM0YB_dabtEPGPTKo-gcw"
+        ],
+        "id": "UCsRM0YB_dabtEPGPTKo-gcw",
+        "name": "Adele",
+        "handle": "adele",
+        "url": "https://www.youtube.com/@adele",
+        "subscriberPrecision": "rounded",
+        "historyAllowed": false,
+        "alternateIds": [
+          "UComP_epzeKzvBX156r6pm1Q"
+        ],
+        "metrics": {
+          "subscribers": 33500000,
+          "views": 19753423920,
+          "videos": 43
+        },
+        "source": "youtube_data_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "instagram": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.instagram.com/adele/"
+        ],
+        "id": "2242640123",
+        "name": "Adele",
+        "handle": "adele",
+        "url": "https://www.instagram.com/adele/",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 55546952
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "tiktok": {
+        "status": "not_matched",
+        "metrics": null
+      },
+      "lastfm": {
+        "status": "disabled_rights",
+        "metrics": {
+          "listeners": null,
+          "scrobbles": null
+        },
+        "note": "Last.fm on hold pending commercial licensing approval (2026-12-05)"
+      }
+    },
+    "changes": {
+      "deezerFans_1d_abs": null,
+      "deezerFans_1d_pct": null,
+      "deezerFans_7d_abs": null,
+      "deezerFans_7d_pct": null,
+      "instagramFollowers_1d_abs": null,
+      "instagramFollowers_1d_pct": null,
+      "instagramFollowers_7d_abs": null,
+      "instagramFollowers_7d_pct": null
+    },
+    "comparisons": [
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 1,
+        "current": 15550842,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 7,
+        "current": 15550842,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 55546952,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 55546952,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      }
+    ],
+    "significantChanges": [],
+    "warnings": [
+      "SAME_NAME_ARTISTS_3_ON_MUSICBRAINZ_GIVE_MBID_TO_PIN",
+      "FIRST_SNAPSHOT_OR_NO_BASELINE_IN_WINDOW"
+    ],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "artistKey": "mbid:c8b03190-306c-4120-bb0b-6f2ebfc06ea9",
+    "inputIndex": 4,
+    "inputName": "The Weeknd",
+    "name": "The Weeknd",
+    "mbid": "c8b03190-306c-4120-bb0b-6f2ebfc06ea9",
+    "musicbrainzUrl": "https://musicbrainz.org/artist/c8b03190-306c-4120-bb0b-6f2ebfc06ea9",
+    "matchStatus": "matched",
+    "matchMethod": "musicbrainz_name",
+    "matchConfidence": 0.9,
+    "observedAt": "2026-12-05T05:17:39.012Z",
+    "deezerFans": 14850672,
+    "youtubeSubscribers": 40400000,
+    "youtubeViews": 38933506696,
+    "youtubeVideos": 206,
+    "instagramFollowers": 76683438,
+    "tiktokFollowers": 11524768,
+    "tiktokLikes": 82285049,
+    "tiktokVideos": 7,
+    "deezerUrl": "https://www.deezer.com/artist/4050205",
+    "youtubeUrl": "https://www.youtube.com/@theweeknd",
+    "instagramUrl": "https://www.instagram.com/theweeknd/",
+    "tiktokUrl": "https://www.tiktok.com/@theweeknd",
+    "youtubeSubscriberPrecision": "rounded",
+    "coverage": {
+      "requested": 4,
+      "successful": 4,
+      "ambiguous": 0,
+      "notFound": 0,
+      "failed": 0
+    },
+    "coverageText": "4/4",
+    "platformStatus": {
+      "deezer": "ok",
+      "youtube": "ok",
+      "instagram": "ok",
+      "tiktok": "ok"
+    },
+    "platforms": {
+      "deezer": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.deezer.com/artist/4050205"
+        ],
+        "id": "4050205",
+        "name": "The Weeknd",
+        "url": "https://www.deezer.com/artist/4050205",
+        "metrics": {
+          "fans": 14850672,
+          "albums": 90
+        },
+        "source": "deezer_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.youtube.com/channel/UC0WP5P-ufpRfjbNrmOWwLBQ"
+        ],
+        "id": "UC0WP5P-ufpRfjbNrmOWwLBQ",
+        "name": "The Weeknd",
+        "handle": "theweeknd",
+        "url": "https://www.youtube.com/@theweeknd",
+        "subscriberPrecision": "rounded",
+        "historyAllowed": false,
+        "metrics": {
+          "subscribers": 40400000,
+          "views": 38933506696,
+          "videos": 206
+        },
+        "source": "youtube_data_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "instagram": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.instagram.com/theweeknd/"
+        ],
+        "id": "266319242",
+        "name": "Abel",
+        "handle": "theweeknd",
+        "url": "https://www.instagram.com/theweeknd/",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 76683438
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "tiktok": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.tiktok.com/@theweeknd"
+        ],
+        "id": "6693590239291917318",
+        "secUid": "MS4wLjABAAAAG3YiXquuv2-O3z4OJpF1-cVHMKpx_JYmOsprbBrmY_MolxRsfK-gkZ4evQpTptGk",
+        "name": "The Weeknd",
+        "handle": "theweeknd",
+        "url": "https://www.tiktok.com/@theweeknd",
+        "countPrecision": "exact",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 11524768,
+          "likes": 82285049,
+          "videos": 7
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "lastfm": {
+        "status": "disabled_rights",
+        "metrics": {
+          "listeners": null,
+          "scrobbles": null
+        },
+        "note": "Last.fm on hold pending commercial licensing approval (2026-12-05)"
+      }
+    },
+    "changes": {
+      "deezerFans_1d_abs": null,
+      "deezerFans_1d_pct": null,
+      "deezerFans_7d_abs": null,
+      "deezerFans_7d_pct": null,
+      "instagramFollowers_1d_abs": null,
+      "instagramFollowers_1d_pct": null,
+      "instagramFollowers_7d_abs": null,
+      "instagramFollowers_7d_pct": null,
+      "tiktokFollowers_1d_abs": null,
+      "tiktokFollowers_1d_pct": null,
+      "tiktokFollowers_7d_abs": null,
+      "tiktokFollowers_7d_pct": null
+    },
+    "comparisons": [
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 1,
+        "current": 14850672,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 7,
+        "current": 14850672,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 76683438,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 76683438,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 11524768,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 11524768,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      }
+    ],
+    "significantChanges": [],
+    "warnings": [
+      "FIRST_SNAPSHOT_OR_NO_BASELINE_IN_WINDOW"
+    ],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "artistKey": "mbid:afb680f2-b6eb-4cd7-a70b-a63b25c763d5",
+    "inputIndex": 12,
+    "inputName": "Bruno Mars",
+    "name": "Bruno Mars",
+    "mbid": "afb680f2-b6eb-4cd7-a70b-a63b25c763d5",
+    "musicbrainzUrl": "https://musicbrainz.org/artist/afb680f2-b6eb-4cd7-a70b-a63b25c763d5",
+    "matchStatus": "matched",
+    "matchMethod": "musicbrainz_name",
+    "matchConfidence": 0.9,
+    "observedAt": "2026-12-05T05:17:39.012Z",
+    "deezerFans": 12901226,
+    "youtubeSubscribers": 44800000,
+    "youtubeViews": 27244247864,
+    "youtubeVideos": 132,
+    "instagramFollowers": 44075484,
+    "tiktokFollowers": 17280116,
+    "tiktokLikes": 98093721,
+    "tiktokVideos": 56,
+    "deezerUrl": "https://www.deezer.com/artist/429675",
+    "youtubeUrl": "https://www.youtube.com/@brunomars",
+    "instagramUrl": "https://www.instagram.com/brunomars/",
+    "tiktokUrl": "https://www.tiktok.com/@brunomars",
+    "youtubeSubscriberPrecision": "rounded",
+    "coverage": {
+      "requested": 4,
+      "successful": 4,
+      "ambiguous": 0,
+      "notFound": 0,
+      "failed": 0
+    },
+    "coverageText": "4/4",
+    "platformStatus": {
+      "deezer": "ok",
+      "youtube": "ok",
+      "instagram": "ok",
+      "tiktok": "ok"
+    },
+    "platforms": {
+      "deezer": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.deezer.com/artist/429675"
+        ],
+        "id": "429675",
+        "name": "Bruno Mars",
+        "url": "https://www.deezer.com/artist/429675",
+        "metrics": {
+          "fans": 12901226,
+          "albums": 38
+        },
+        "source": "deezer_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.youtube.com/channel/UCoUM-UJ7rirJYP8CQ0EIaHA"
+        ],
+        "id": "UCoUM-UJ7rirJYP8CQ0EIaHA",
+        "name": "Bruno Mars",
+        "handle": "brunomars",
+        "url": "https://www.youtube.com/@brunomars",
+        "subscriberPrecision": "rounded",
+        "historyAllowed": false,
+        "metrics": {
+          "subscribers": 44800000,
+          "views": 27244247864,
+          "videos": 132
+        },
+        "source": "youtube_data_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "instagram": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.instagram.com/brunomars/"
+        ],
+        "id": "20053826",
+        "name": "Bruno Mars",
+        "handle": "brunomars",
+        "url": "https://www.instagram.com/brunomars/",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 44075484
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "tiktok": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.tiktok.com/@brunomars"
+        ],
+        "id": "159398380291555328",
+        "secUid": "MS4wLjABAAAA06euMtqRvuACJv5KhDdrE3qY5de2t6uDGKt3j0xe5bzqoPk-x1IFhG8gxHAfaxmH",
+        "name": "Bruno Mars",
+        "handle": "brunomars",
+        "url": "https://www.tiktok.com/@brunomars",
+        "countPrecision": "exact",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 17280116,
+          "likes": 98093721,
+          "videos": 56
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "lastfm": {
+        "status": "disabled_rights",
+        "metrics": {
+          "listeners": null,
+          "scrobbles": null
+        },
+        "note": "Last.fm on hold pending commercial licensing approval (2026-12-05)"
+      }
+    },
+    "changes": {
+      "deezerFans_1d_abs": null,
+      "deezerFans_1d_pct": null,
+      "deezerFans_7d_abs": null,
+      "deezerFans_7d_pct": null,
+      "instagramFollowers_1d_abs": null,
+      "instagramFollowers_1d_pct": null,
+      "instagramFollowers_7d_abs": null,
+      "instagramFollowers_7d_pct": null,
+      "tiktokFollowers_1d_abs": null,
+      "tiktokFollowers_1d_pct": null,
+      "tiktokFollowers_7d_abs": null,
+      "tiktokFollowers_7d_pct": null
+    },
+    "comparisons": [
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 1,
+        "current": 12901226,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 7,
+        "current": 12901226,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 44075484,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 44075484,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 17280116,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 17280116,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      }
+    ],
+    "significantChanges": [],
+    "warnings": [
+      "FIRST_SNAPSHOT_OR_NO_BASELINE_IN_WINDOW"
+    ],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "artistKey": "mbid:20244d07-534f-4eff-b4d4-930878889970",
+    "inputIndex": 3,
+    "inputName": "Taylor Swift",
+    "name": "Taylor Swift",
+    "mbid": "20244d07-534f-4eff-b4d4-930878889970",
+    "musicbrainzUrl": "https://musicbrainz.org/artist/20244d07-534f-4eff-b4d4-930878889970",
+    "matchStatus": "matched",
+    "matchMethod": "musicbrainz_name",
+    "matchConfidence": 0.9,
+    "observedAt": "2026-12-05T05:17:39.012Z",
+    "deezerFans": 12808660,
+    "youtubeSubscribers": 63500000,
+    "youtubeViews": 47429460395,
+    "youtubeVideos": 668,
+    "instagramFollowers": 270755260,
+    "tiktokFollowers": 33285570,
+    "tiktokLikes": 279782195,
+    "tiktokVideos": 86,
+    "deezerUrl": "https://www.deezer.com/artist/12246",
+    "youtubeUrl": "https://www.youtube.com/@taylorswift",
+    "instagramUrl": "https://www.instagram.com/taylorswift/",
+    "tiktokUrl": "https://www.tiktok.com/@taylorswift",
+    "youtubeSubscriberPrecision": "rounded",
+    "coverage": {
+      "requested": 4,
+      "successful": 4,
+      "ambiguous": 0,
+      "notFound": 0,
+      "failed": 0
+    },
+    "coverageText": "4/4",
+    "platformStatus": {
+      "deezer": "ok",
+      "youtube": "ok",
+      "instagram": "ok",
+      "tiktok": "ok"
+    },
+    "platforms": {
+      "deezer": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.deezer.com/artist/12246"
+        ],
+        "id": "12246",
+        "name": "Taylor Swift",
+        "url": "https://www.deezer.com/artist/12246",
+        "metrics": {
+          "fans": 12808660,
+          "albums": 120
+        },
+        "source": "deezer_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.youtube.com/channel/UCANLZYMidaCbLQFWXBC95Jg",
+          "https://www.youtube.com/channel/UCqECaJ8Gagnn7YCbPEzWH6g"
+        ],
+        "id": "UCqECaJ8Gagnn7YCbPEzWH6g",
+        "name": "Taylor Swift",
+        "handle": "taylorswift",
+        "url": "https://www.youtube.com/@taylorswift",
+        "subscriberPrecision": "rounded",
+        "historyAllowed": false,
+        "alternateIds": [
+          "UCANLZYMidaCbLQFWXBC95Jg"
+        ],
+        "metrics": {
+          "subscribers": 63500000,
+          "views": 47429460395,
+          "videos": 668
+        },
+        "source": "youtube_data_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "instagram": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.instagram.com/taylorswift/"
+        ],
+        "id": "11830955",
+        "name": "Taylor Swift",
+        "handle": "taylorswift",
+        "url": "https://www.instagram.com/taylorswift/",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 270755260
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "tiktok": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.tiktok.com/@taylorswift"
+        ],
+        "id": "6881290705605477381",
+        "secUid": "MS4wLjABAAAAqB08cUbXaDWqbD6MCga2RbGTuhfO2EsHayBYx08NDrN7IE3jQuRDNNN6YwyfH6_6",
+        "name": "Taylor Swift",
+        "handle": "taylorswift",
+        "url": "https://www.tiktok.com/@taylorswift",
+        "countPrecision": "exact",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 33285570,
+          "likes": 279782195,
+          "videos": 86
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "lastfm": {
+        "status": "disabled_rights",
+        "metrics": {
+          "listeners": null,
+          "scrobbles": null
+        },
+        "note": "Last.fm on hold pending commercial licensing approval (2026-12-05)"
+      }
+    },
+    "changes": {
+      "deezerFans_1d_abs": null,
+      "deezerFans_1d_pct": null,
+      "deezerFans_7d_abs": null,
+      "deezerFans_7d_pct": null,
+      "instagramFollowers_1d_abs": null,
+      "instagramFollowers_1d_pct": null,
+      "instagramFollowers_7d_abs": null,
+      "instagramFollowers_7d_pct": null,
+      "tiktokFollowers_1d_abs": null,
+      "tiktokFollowers_1d_pct": null,
+      "tiktokFollowers_7d_abs": null,
+      "tiktokFollowers_7d_pct": null
+    },
+    "comparisons": [
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 1,
+        "current": 12808660,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 7,
+        "current": 12808660,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 270755260,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 270755260,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 33285570,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 33285570,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      }
+    ],
+    "significantChanges": [],
+    "warnings": [
+      "FIRST_SNAPSHOT_OR_NO_BASELINE_IN_WINDOW"
+    ],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "artistKey": "mbid:bf24ca37-25f4-4e34-9aec-460b94364cfc",
+    "inputIndex": 11,
+    "inputName": "Shakira",
+    "name": "Shakira",
+    "mbid": "bf24ca37-25f4-4e34-9aec-460b94364cfc",
+    "musicbrainzUrl": "https://musicbrainz.org/artist/bf24ca37-25f4-4e34-9aec-460b94364cfc",
+    "matchStatus": "matched",
+    "matchMethod": "musicbrainz_name",
+    "matchConfidence": 0.9,
+    "observedAt": "2026-12-05T05:17:39.012Z",
+    "deezerFans": 11837137,
+    "youtubeSubscribers": 54600000,
+    "youtubeViews": 40103681501,
+    "youtubeVideos": 421,
+    "instagramFollowers": 102745586,
+    "tiktokFollowers": 56337704,
+    "tiktokLikes": 528117939,
+    "tiktokVideos": 440,
+    "deezerUrl": "https://www.deezer.com/artist/160",
+    "youtubeUrl": "https://www.youtube.com/@shakira",
+    "instagramUrl": "https://www.instagram.com/shakira/",
+    "tiktokUrl": "https://www.tiktok.com/@shakira",
+    "youtubeSubscriberPrecision": "rounded",
+    "coverage": {
+      "requested": 4,
+      "successful": 4,
+      "ambiguous": 0,
+      "notFound": 0,
+      "failed": 0
+    },
+    "coverageText": "4/4",
+    "platformStatus": {
+      "deezer": "ok",
+      "youtube": "ok",
+      "instagram": "ok",
+      "tiktok": "ok"
+    },
+    "platforms": {
+      "deezer": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.deezer.com/artist/160"
+        ],
+        "id": "160",
+        "name": "Shakira",
+        "url": "https://www.deezer.com/artist/160",
+        "metrics": {
+          "fans": 11837137,
+          "albums": 69
+        },
+        "source": "deezer_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.youtube.com/channel/UCGnjeahCJW1AF34HBmQTJ-Q",
+          "https://www.youtube.com/user/Shakira"
+        ],
+        "id": "UCYLNGLIzMhRTi6ZOLjAPSmw",
+        "name": "Shakira",
+        "handle": "shakira",
+        "url": "https://www.youtube.com/@shakira",
+        "subscriberPrecision": "rounded",
+        "historyAllowed": false,
+        "alternateIds": [
+          "UCGnjeahCJW1AF34HBmQTJ-Q"
+        ],
+        "metrics": {
+          "subscribers": 54600000,
+          "views": 40103681501,
+          "videos": 421
+        },
+        "source": "youtube_data_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "instagram": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.instagram.com/shakira/"
+        ],
+        "id": "217867189",
+        "name": "Shakira",
+        "handle": "shakira",
+        "url": "https://www.instagram.com/shakira/",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 102745586
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "tiktok": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.tiktok.com/@shakira"
+        ],
+        "id": "168541398546182144",
+        "secUid": "MS4wLjABAAAAMTSBCxTaYvqbcRpT924iKILvChaXJEW2t8QEMK3s5NtXENf85cwPjT-biAUnsUfb",
+        "name": "Shakira",
+        "handle": "shakira",
+        "url": "https://www.tiktok.com/@shakira",
+        "countPrecision": "exact",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 56337704,
+          "likes": 528117939,
+          "videos": 440
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "lastfm": {
+        "status": "disabled_rights",
+        "metrics": {
+          "listeners": null,
+          "scrobbles": null
+        },
+        "note": "Last.fm on hold pending commercial licensing approval (2026-12-05)"
+      }
+    },
+    "changes": {
+      "deezerFans_1d_abs": null,
+      "deezerFans_1d_pct": null,
+      "deezerFans_7d_abs": null,
+      "deezerFans_7d_pct": null,
+      "instagramFollowers_1d_abs": null,
+      "instagramFollowers_1d_pct": null,
+      "instagramFollowers_7d_abs": null,
+      "instagramFollowers_7d_pct": null,
+      "tiktokFollowers_1d_abs": null,
+      "tiktokFollowers_1d_pct": null,
+      "tiktokFollowers_7d_abs": null,
+      "tiktokFollowers_7d_pct": null
+    },
+    "comparisons": [
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 1,
+        "current": 11837137,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 7,
+        "current": 11837137,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 102745586,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 102745586,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 56337704,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 56337704,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      }
+    ],
+    "significantChanges": [],
+    "warnings": [
+      "SAME_NAME_ARTISTS_2_ON_MUSICBRAINZ_GIVE_MBID_TO_PIN",
+      "FIRST_SNAPSHOT_OR_NO_BASELINE_IN_WINDOW"
+    ],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "artistKey": "mbid:012151a8-0f9a-44c9-997f-ebd68b5389f9",
+    "inputIndex": 8,
+    "inputName": "Imagine Dragons",
+    "name": "Imagine Dragons",
+    "mbid": "012151a8-0f9a-44c9-997f-ebd68b5389f9",
+    "musicbrainzUrl": "https://musicbrainz.org/artist/012151a8-0f9a-44c9-997f-ebd68b5389f9",
+    "matchStatus": "matched",
+    "matchMethod": "musicbrainz_name",
+    "matchConfidence": 0.9,
+    "observedAt": "2026-12-05T05:17:39.012Z",
+    "deezerFans": 9580919,
+    "youtubeSubscribers": 33400000,
+    "youtubeViews": 23932278342,
+    "youtubeVideos": 274,
+    "instagramFollowers": 9998156,
+    "tiktokFollowers": null,
+    "tiktokLikes": null,
+    "tiktokVideos": null,
+    "deezerUrl": "https://www.deezer.com/artist/416239",
+    "youtubeUrl": "https://www.youtube.com/@imaginedragons",
+    "instagramUrl": "https://www.instagram.com/imaginedragons/",
+    "tiktokUrl": null,
+    "youtubeSubscriberPrecision": "rounded",
+    "coverage": {
+      "requested": 4,
+      "successful": 3,
+      "ambiguous": 0,
+      "notFound": 1,
+      "failed": 0
+    },
+    "coverageText": "3/4",
+    "platformStatus": {
+      "deezer": "ok",
+      "youtube": "ok",
+      "instagram": "ok",
+      "tiktok": "not_matched"
+    },
+    "platforms": {
+      "deezer": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.deezer.com/artist/416239"
+        ],
+        "id": "416239",
+        "name": "Imagine Dragons",
+        "url": "https://www.deezer.com/artist/416239",
+        "metrics": {
+          "fans": 9580919,
+          "albums": 65
+        },
+        "source": "deezer_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.youtube.com/channel/UCpx_k19S2vUutWUUM9qmXEg",
+          "https://www.youtube.com/channel/UCT9zcQNlyht7fRlcjmflRSA"
+        ],
+        "id": "UCT9zcQNlyht7fRlcjmflRSA",
+        "name": "ImagineDragons",
+        "handle": "imaginedragons",
+        "url": "https://www.youtube.com/@imaginedragons",
+        "subscriberPrecision": "rounded",
+        "historyAllowed": false,
+        "alternateIds": [
+          "UCpx_k19S2vUutWUUM9qmXEg"
+        ],
+        "metrics": {
+          "subscribers": 33400000,
+          "views": 23932278342,
+          "videos": 274
+        },
+        "source": "youtube_data_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "instagram": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.instagram.com/imaginedragons/"
+        ],
+        "id": "20282699",
+        "name": "Imagine Dragons",
+        "handle": "imaginedragons",
+        "url": "https://www.instagram.com/imaginedragons/",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 9998156
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "tiktok": {
+        "status": "not_matched",
+        "metrics": null
+      },
+      "lastfm": {
+        "status": "disabled_rights",
+        "metrics": {
+          "listeners": null,
+          "scrobbles": null
+        },
+        "note": "Last.fm on hold pending commercial licensing approval (2026-12-05)"
+      }
+    },
+    "changes": {
+      "deezerFans_1d_abs": null,
+      "deezerFans_1d_pct": null,
+      "deezerFans_7d_abs": null,
+      "deezerFans_7d_pct": null,
+      "instagramFollowers_1d_abs": null,
+      "instagramFollowers_1d_pct": null,
+      "instagramFollowers_7d_abs": null,
+      "instagramFollowers_7d_pct": null
+    },
+    "comparisons": [
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 1,
+        "current": 9580919,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 7,
+        "current": 9580919,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 9998156,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 9998156,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      }
+    ],
+    "significantChanges": [],
+    "warnings": [
+      "FIRST_SNAPSHOT_OR_NO_BASELINE_IN_WINDOW"
+    ],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "artistKey": "mbid:f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+    "inputIndex": 2,
+    "inputName": "Billie Eilish",
+    "name": "Billie Eilish",
+    "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+    "musicbrainzUrl": "https://musicbrainz.org/artist/f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+    "matchStatus": "matched",
+    "matchMethod": "musicbrainz_name",
+    "matchConfidence": 0.9,
+    "observedAt": "2026-12-05T05:17:39.012Z",
+    "deezerFans": 9333596,
+    "youtubeSubscribers": 58800000,
+    "youtubeViews": 23837129931,
+    "youtubeVideos": 212,
+    "instagramFollowers": 123055335,
+    "tiktokFollowers": 74446914,
+    "tiktokLikes": 568075482,
+    "tiktokVideos": 83,
+    "deezerUrl": "https://www.deezer.com/artist/9635624",
+    "youtubeUrl": "https://www.youtube.com/@billieeilish",
+    "instagramUrl": "https://www.instagram.com/billieeilish/",
+    "tiktokUrl": "https://www.tiktok.com/@billieeilish",
+    "youtubeSubscriberPrecision": "rounded",
+    "coverage": {
+      "requested": 4,
+      "successful": 4,
+      "ambiguous": 0,
+      "notFound": 0,
+      "failed": 0
+    },
+    "coverageText": "4/4",
+    "platformStatus": {
+      "deezer": "ok",
+      "youtube": "ok",
+      "instagram": "ok",
+      "tiktok": "ok"
+    },
+    "platforms": {
+      "deezer": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.deezer.com/artist/9635624"
+        ],
+        "id": "9635624",
+        "name": "Billie Eilish",
+        "url": "https://www.deezer.com/artist/9635624",
+        "metrics": {
+          "fans": 9333596,
+          "albums": 32
+        },
+        "source": "deezer_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.youtube.com/channel/UCiGm_E4ZwYSHV3bcW1pnSeQ"
+        ],
+        "id": "UCiGm_E4ZwYSHV3bcW1pnSeQ",
+        "name": "Billie Eilish",
+        "handle": "billieeilish",
+        "url": "https://www.youtube.com/@billieeilish",
+        "subscriberPrecision": "rounded",
+        "historyAllowed": false,
+        "metrics": {
+          "subscribers": 58800000,
+          "views": 23837129931,
+          "videos": 212
+        },
+        "source": "youtube_data_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "instagram": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.instagram.com/billieeilish/"
+        ],
+        "id": "28527810",
+        "name": "BILLIE EILISH",
+        "handle": "billieeilish",
+        "url": "https://www.instagram.com/billieeilish/",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 123055335
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "tiktok": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.tiktok.com/@billieeilish"
+        ],
+        "id": "6879693940111901701",
+        "secUid": "MS4wLjABAAAAQC9D0J9C7zCdiToBJvaCHEZZl1FXTKeeSVoyGQld--0hcxb3lqDTxaSRjByAVlAs",
+        "name": "BILLIE EILISH",
+        "handle": "billieeilish",
+        "url": "https://www.tiktok.com/@billieeilish",
+        "countPrecision": "exact",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 74446914,
+          "likes": 568075482,
+          "videos": 83
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "lastfm": {
+        "status": "disabled_rights",
+        "metrics": {
+          "listeners": null,
+          "scrobbles": null
+        },
+        "note": "Last.fm on hold pending commercial licensing approval (2026-12-05)"
+      }
+    },
+    "changes": {
+      "deezerFans_1d_abs": null,
+      "deezerFans_1d_pct": null,
+      "deezerFans_7d_abs": null,
+      "deezerFans_7d_pct": null,
+      "instagramFollowers_1d_abs": null,
+      "instagramFollowers_1d_pct": null,
+      "instagramFollowers_7d_abs": null,
+      "instagramFollowers_7d_pct": null,
+      "tiktokFollowers_1d_abs": null,
+      "tiktokFollowers_1d_pct": null,
+      "tiktokFollowers_7d_abs": null,
+      "tiktokFollowers_7d_pct": null
+    },
+    "comparisons": [
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 1,
+        "current": 9333596,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 7,
+        "current": 9333596,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 123055335,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 123055335,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 74446914,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 74446914,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      }
+    ],
+    "significantChanges": [],
+    "warnings": [
+      "SAME_NAME_ARTISTS_2_ON_MUSICBRAINZ_GIVE_MBID_TO_PIN",
+      "FIRST_SNAPSHOT_OR_NO_BASELINE_IN_WINDOW"
+    ],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "artistKey": "mbid:6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+    "inputIndex": 0,
+    "inputName": "Dua Lipa",
+    "name": "Dua Lipa",
+    "mbid": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+    "musicbrainzUrl": "https://musicbrainz.org/artist/6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+    "matchStatus": "matched",
+    "matchMethod": "musicbrainz_name",
+    "matchConfidence": 0.9,
+    "observedAt": "2026-12-05T05:17:39.012Z",
+    "deezerFans": 8833769,
+    "youtubeSubscribers": 25600000,
+    "youtubeViews": 16978076061,
+    "youtubeVideos": 343,
+    "instagramFollowers": 88705929,
+    "tiktokFollowers": 12404419,
+    "tiktokLikes": 94448579,
+    "tiktokVideos": 146,
+    "deezerUrl": "https://www.deezer.com/artist/8706544",
+    "youtubeUrl": "https://www.youtube.com/@dualipa",
+    "instagramUrl": "https://www.instagram.com/dualipa/",
+    "tiktokUrl": "https://www.tiktok.com/@dualipaofficial",
+    "youtubeSubscriberPrecision": "rounded",
+    "coverage": {
+      "requested": 4,
+      "successful": 4,
+      "ambiguous": 0,
+      "notFound": 0,
+      "failed": 0
+    },
+    "coverageText": "4/4",
+    "platformStatus": {
+      "deezer": "ok",
+      "youtube": "ok",
+      "instagram": "ok",
+      "tiktok": "ok"
+    },
+    "platforms": {
+      "deezer": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.deezer.com/artist/346494261",
+          "https://www.deezer.com/artist/8706544"
+        ],
+        "id": "8706544",
+        "name": "Dua Lipa",
+        "url": "https://www.deezer.com/artist/8706544",
+        "alternateIds": [
+          "346494261"
+        ],
+        "metrics": {
+          "fans": 8833769,
+          "albums": 137
+        },
+        "source": "deezer_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.youtube.com/channel/UC-J-KZfRV8c13fOCkhXdLiQ"
+        ],
+        "id": "UC-J-KZfRV8c13fOCkhXdLiQ",
+        "name": "Dua Lipa",
+        "handle": "dualipa",
+        "url": "https://www.youtube.com/@dualipa",
+        "subscriberPrecision": "rounded",
+        "historyAllowed": false,
+        "metrics": {
+          "subscribers": 25600000,
+          "views": 16978076061,
+          "videos": 343
+        },
+        "source": "youtube_data_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "instagram": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.instagram.com/dualipa/"
+        ],
+        "id": "12331195",
+        "name": "DUA LIPA",
+        "handle": "dualipa",
+        "url": "https://www.instagram.com/dualipa/",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 88705929
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "tiktok": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.tiktok.com/@dualipaofficial"
+        ],
+        "id": "170447429077598208",
+        "secUid": "MS4wLjABAAAAJypGod6uEG7eZnTAFQAJCxESeCTznEI8o4tYcRggKlzBZSedv00sXBxqHlYCc2mI",
+        "name": "Dua Lipa",
+        "handle": "dualipaofficial",
+        "url": "https://www.tiktok.com/@dualipaofficial",
+        "countPrecision": "exact",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 12404419,
+          "likes": 94448579,
+          "videos": 146
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "lastfm": {
+        "status": "disabled_rights",
+        "metrics": {
+          "listeners": null,
+          "scrobbles": null
+        },
+        "note": "Last.fm on hold pending commercial licensing approval (2026-12-05)"
+      }
+    },
+    "changes": {
+      "deezerFans_1d_abs": null,
+      "deezerFans_1d_pct": null,
+      "deezerFans_7d_abs": null,
+      "deezerFans_7d_pct": null,
+      "instagramFollowers_1d_abs": null,
+      "instagramFollowers_1d_pct": null,
+      "instagramFollowers_7d_abs": null,
+      "instagramFollowers_7d_pct": null,
+      "tiktokFollowers_1d_abs": null,
+      "tiktokFollowers_1d_pct": null,
+      "tiktokFollowers_7d_abs": null,
+      "tiktokFollowers_7d_pct": null
+    },
+    "comparisons": [
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 1,
+        "current": 8833769,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 7,
+        "current": 8833769,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 88705929,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 88705929,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 12404419,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 12404419,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      }
+    ],
+    "significantChanges": [],
+    "warnings": [
+      "FIRST_SNAPSHOT_OR_NO_BASELINE_IN_WINDOW"
+    ],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "artistKey": "mbid:89aa5ecb-59ad-46f5-b3eb-2d424e941f19",
+    "inputIndex": 6,
+    "inputName": "Bad Bunny",
+    "name": "Bad Bunny",
+    "mbid": "89aa5ecb-59ad-46f5-b3eb-2d424e941f19",
+    "musicbrainzUrl": "https://musicbrainz.org/artist/89aa5ecb-59ad-46f5-b3eb-2d424e941f19",
+    "matchStatus": "matched",
+    "matchMethod": "musicbrainz_name",
+    "matchConfidence": 0.9,
+    "observedAt": "2026-12-05T05:17:39.012Z",
+    "deezerFans": 8109073,
+    "youtubeSubscribers": 53400000,
+    "youtubeViews": 50714836551,
+    "youtubeVideos": 190,
+    "instagramFollowers": 53025436,
+    "tiktokFollowers": 41213426,
+    "tiktokLikes": 445819859,
+    "tiktokVideos": 11,
+    "deezerUrl": "https://www.deezer.com/artist/10583405",
+    "youtubeUrl": "https://www.youtube.com/@badbunnypr",
+    "instagramUrl": "https://www.instagram.com/badbunnypr/",
+    "tiktokUrl": "https://www.tiktok.com/@badbunny",
+    "youtubeSubscriberPrecision": "rounded",
+    "coverage": {
+      "requested": 4,
+      "successful": 4,
+      "ambiguous": 0,
+      "notFound": 0,
+      "failed": 0
+    },
+    "coverageText": "4/4",
+    "platformStatus": {
+      "deezer": "ok",
+      "youtube": "ok",
+      "instagram": "ok",
+      "tiktok": "ok"
+    },
+    "platforms": {
+      "deezer": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.deezer.com/artist/10583405"
+        ],
+        "id": "10583405",
+        "name": "Bad Bunny",
+        "url": "https://www.deezer.com/artist/10583405",
+        "metrics": {
+          "fans": 8109073,
+          "albums": 92
+        },
+        "source": "deezer_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.youtube.com/channel/UCmBA_wu8xGg1OfOkfW13Q0Q"
+        ],
+        "id": "UCmBA_wu8xGg1OfOkfW13Q0Q",
+        "name": "Bad Bunny",
+        "handle": "badbunnypr",
+        "url": "https://www.youtube.com/@badbunnypr",
+        "subscriberPrecision": "rounded",
+        "historyAllowed": false,
+        "metrics": {
+          "subscribers": 53400000,
+          "views": 50714836551,
+          "videos": 190
+        },
+        "source": "youtube_data_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "instagram": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.instagram.com/badbunnypr/"
+        ],
+        "id": "197260775",
+        "name": "Benito Antonio",
+        "handle": "badbunnypr",
+        "url": "https://www.instagram.com/badbunnypr/",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 53025436
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "tiktok": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.tiktok.com/@badbunny"
+        ],
+        "id": "7047450743465477126",
+        "secUid": "MS4wLjABAAAAhxvSFp8FPW1xhPCzgTzExrCo7Onwd2CuvldSXoUM5oSMLsfR8p6wBNMiWVgBg6V_",
+        "name": "Bad Bunny",
+        "handle": "badbunny",
+        "url": "https://www.tiktok.com/@badbunny",
+        "countPrecision": "exact",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 41213426,
+          "likes": 445819859,
+          "videos": 11
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "lastfm": {
+        "status": "disabled_rights",
+        "metrics": {
+          "listeners": null,
+          "scrobbles": null
+        },
+        "note": "Last.fm on hold pending commercial licensing approval (2026-12-05)"
+      }
+    },
+    "changes": {
+      "deezerFans_1d_abs": null,
+      "deezerFans_1d_pct": null,
+      "deezerFans_7d_abs": null,
+      "deezerFans_7d_pct": null,
+      "instagramFollowers_1d_abs": null,
+      "instagramFollowers_1d_pct": null,
+      "instagramFollowers_7d_abs": null,
+      "instagramFollowers_7d_pct": null,
+      "tiktokFollowers_1d_abs": null,
+      "tiktokFollowers_1d_pct": null,
+      "tiktokFollowers_7d_abs": null,
+      "tiktokFollowers_7d_pct": null
+    },
+    "comparisons": [
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 1,
+        "current": 8109073,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 7,
+        "current": 8109073,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 53025436,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 53025436,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 41213426,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 41213426,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      }
+    ],
+    "significantChanges": [],
+    "warnings": [
+      "FIRST_SNAPSHOT_OR_NO_BASELINE_IN_WINDOW"
+    ],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "artistKey": "mbid:381086ea-f511-4aba-bdf9-71c753dc5077",
+    "inputIndex": 14,
+    "inputName": "Kendrick Lamar",
+    "name": "Kendrick Lamar",
+    "mbid": "381086ea-f511-4aba-bdf9-71c753dc5077",
+    "musicbrainzUrl": "https://musicbrainz.org/artist/381086ea-f511-4aba-bdf9-71c753dc5077",
+    "matchStatus": "matched",
+    "matchMethod": "musicbrainz_name",
+    "matchConfidence": 0.9,
+    "observedAt": "2026-12-05T05:17:39.012Z",
+    "deezerFans": 6219127,
+    "youtubeSubscribers": 20400000,
+    "youtubeViews": 13111104931,
+    "youtubeVideos": 40,
+    "instagramFollowers": null,
+    "tiktokFollowers": null,
+    "tiktokLikes": null,
+    "tiktokVideos": null,
+    "deezerUrl": "https://www.deezer.com/artist/525046",
+    "youtubeUrl": "https://www.youtube.com/@kendricklamar",
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "youtubeSubscriberPrecision": "rounded",
+    "coverage": {
+      "requested": 4,
+      "successful": 2,
+      "ambiguous": 1,
+      "notFound": 1,
+      "failed": 0
+    },
+    "coverageText": "2/4",
+    "platformStatus": {
+      "deezer": "ok",
+      "youtube": "ok",
+      "instagram": "ambiguous",
+      "tiktok": "not_matched"
+    },
+    "platforms": {
+      "deezer": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.deezer.com/artist/525046"
+        ],
+        "id": "525046",
+        "name": "Kendrick Lamar",
+        "url": "https://www.deezer.com/artist/525046",
+        "metrics": {
+          "fans": 6219127,
+          "albums": 35
+        },
+        "source": "deezer_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.youtube.com/channel/UC3lBXcrKFnFAFkfVk5WuKcQ",
+          "https://www.youtube.com/channel/UCoYfzC2zMlc9M-Odgaf6OSg"
+        ],
+        "id": "UC3lBXcrKFnFAFkfVk5WuKcQ",
+        "name": "Kendrick Lamar",
+        "handle": "kendricklamar",
+        "url": "https://www.youtube.com/@kendricklamar",
+        "subscriberPrecision": "rounded",
+        "historyAllowed": false,
+        "alternateIds": [
+          "UCoYfzC2zMlc9M-Odgaf6OSg"
+        ],
+        "metrics": {
+          "subscribers": 20400000,
+          "views": 13111104931,
+          "videos": 40
+        },
+        "source": "youtube_data_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "instagram": {
+        "status": "ambiguous",
+        "metrics": null,
+        "candidates": [
+          "https://www.instagram.com/jojoruski/",
+          "https://www.instagram.com/kendricklamar/"
+        ]
+      },
+      "tiktok": {
+        "status": "not_matched",
+        "metrics": null
+      },
+      "lastfm": {
+        "status": "disabled_rights",
+        "metrics": {
+          "listeners": null,
+          "scrobbles": null
+        },
+        "note": "Last.fm on hold pending commercial licensing approval (2026-12-05)"
+      }
+    },
+    "changes": {
+      "deezerFans_1d_abs": null,
+      "deezerFans_1d_pct": null,
+      "deezerFans_7d_abs": null,
+      "deezerFans_7d_pct": null
+    },
+    "comparisons": [
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 1,
+        "current": 6219127,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 7,
+        "current": 6219127,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      }
+    ],
+    "significantChanges": [],
+    "warnings": [
+      "FIRST_SNAPSHOT_OR_NO_BASELINE_IN_WINDOW"
+    ],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "artistKey": "mbid:b7539c32-53e7-4908-bda3-81449c367da6",
+    "inputIndex": 19,
+    "inputName": "Lana Del Rey",
+    "name": "Lana Del Rey",
+    "mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
+    "musicbrainzUrl": "https://musicbrainz.org/artist/b7539c32-53e7-4908-bda3-81449c367da6",
+    "matchStatus": "matched",
+    "matchMethod": "musicbrainz_name",
+    "matchConfidence": 0.9,
+    "observedAt": "2026-12-05T05:17:39.012Z",
+    "deezerFans": 5869003,
+    "youtubeSubscribers": null,
+    "youtubeViews": null,
+    "youtubeVideos": null,
+    "instagramFollowers": 25381431,
+    "tiktokFollowers": 7591955,
+    "tiktokLikes": 4550615,
+    "tiktokVideos": 2,
+    "deezerUrl": "https://www.deezer.com/artist/1424821",
+    "youtubeUrl": null,
+    "instagramUrl": "https://www.instagram.com/honeymoon/",
+    "tiktokUrl": "https://www.tiktok.com/@lanadelrey",
+    "youtubeSubscriberPrecision": null,
+    "coverage": {
+      "requested": 4,
+      "successful": 3,
+      "ambiguous": 0,
+      "notFound": 1,
+      "failed": 0
+    },
+    "coverageText": "3/4",
+    "platformStatus": {
+      "deezer": "ok",
+      "youtube": "not_matched",
+      "instagram": "ok",
+      "tiktok": "ok"
+    },
+    "platforms": {
+      "deezer": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.deezer.com/artist/1424821"
+        ],
+        "id": "1424821",
+        "name": "Lana Del Rey",
+        "url": "https://www.deezer.com/artist/1424821",
+        "metrics": {
+          "fans": 5869003,
+          "albums": 71
+        },
+        "source": "deezer_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "youtube": {
+        "status": "not_matched",
+        "metrics": null
+      },
+      "instagram": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.instagram.com/honeymoon/"
+        ],
+        "id": "1707509864",
+        "name": "LANA DEL REY",
+        "handle": "honeymoon",
+        "url": "https://www.instagram.com/honeymoon/",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 25381431
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "tiktok": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.tiktok.com/@lanadelrey"
+        ],
+        "id": "6922236182459040774",
+        "secUid": "MS4wLjABAAAAmpzP975srCEKbSRWp1SE5Dc4T6O-oVj0SDUyjSjl-wscLXtzTNORYn9JAdeltOVj",
+        "name": "Lana Del Rey",
+        "handle": "lanadelrey",
+        "url": "https://www.tiktok.com/@lanadelrey",
+        "countPrecision": "exact",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 7591955,
+          "likes": 4550615,
+          "videos": 2
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "lastfm": {
+        "status": "disabled_rights",
+        "metrics": {
+          "listeners": null,
+          "scrobbles": null
+        },
+        "note": "Last.fm on hold pending commercial licensing approval (2026-12-05)"
+      }
+    },
+    "changes": {
+      "deezerFans_1d_abs": null,
+      "deezerFans_1d_pct": null,
+      "deezerFans_7d_abs": null,
+      "deezerFans_7d_pct": null,
+      "instagramFollowers_1d_abs": null,
+      "instagramFollowers_1d_pct": null,
+      "instagramFollowers_7d_abs": null,
+      "instagramFollowers_7d_pct": null,
+      "tiktokFollowers_1d_abs": null,
+      "tiktokFollowers_1d_pct": null,
+      "tiktokFollowers_7d_abs": null,
+      "tiktokFollowers_7d_pct": null
+    },
+    "comparisons": [
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 1,
+        "current": 5869003,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 7,
+        "current": 5869003,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 25381431,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 25381431,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 7591955,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 7591955,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      }
+    ],
+    "significantChanges": [],
+    "warnings": [
+      "FIRST_SNAPSHOT_OR_NO_BASELINE_IN_WINDOW"
+    ],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "artistKey": "mbid:ada7a83c-e3e1-40f1-93f9-3e73dbc9298a",
+    "inputIndex": 16,
+    "inputName": "Arctic Monkeys",
+    "name": "Arctic Monkeys",
+    "mbid": "ada7a83c-e3e1-40f1-93f9-3e73dbc9298a",
+    "musicbrainzUrl": "https://musicbrainz.org/artist/ada7a83c-e3e1-40f1-93f9-3e73dbc9298a",
+    "matchStatus": "matched",
+    "matchMethod": "musicbrainz_name",
+    "matchConfidence": 0.9,
+    "observedAt": "2026-12-05T05:17:39.012Z",
+    "deezerFans": 4994653,
+    "youtubeSubscribers": 9590000,
+    "youtubeViews": 8238153241,
+    "youtubeVideos": 90,
+    "instagramFollowers": 7752497,
+    "tiktokFollowers": null,
+    "tiktokLikes": null,
+    "tiktokVideos": null,
+    "deezerUrl": "https://www.deezer.com/artist/1182",
+    "youtubeUrl": "https://www.youtube.com/@arcticmonkeys",
+    "instagramUrl": "https://www.instagram.com/arcticmonkeys/",
+    "tiktokUrl": null,
+    "youtubeSubscriberPrecision": "rounded",
+    "coverage": {
+      "requested": 4,
+      "successful": 3,
+      "ambiguous": 0,
+      "notFound": 1,
+      "failed": 0
+    },
+    "coverageText": "3/4",
+    "platformStatus": {
+      "deezer": "ok",
+      "youtube": "ok",
+      "instagram": "ok",
+      "tiktok": "not_matched"
+    },
+    "platforms": {
+      "deezer": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.deezer.com/artist/1182"
+        ],
+        "id": "1182",
+        "name": "Arctic Monkeys",
+        "url": "https://www.deezer.com/artist/1182",
+        "metrics": {
+          "fans": 4994653,
+          "albums": 35
+        },
+        "source": "deezer_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.youtube.com/channel/UC-KTRBl9_6AX10-Y7IKwKdw"
+        ],
+        "id": "UC-KTRBl9_6AX10-Y7IKwKdw",
+        "name": "Official Arctic Monkeys",
+        "handle": "arcticmonkeys",
+        "url": "https://www.youtube.com/@arcticmonkeys",
+        "subscriberPrecision": "rounded",
+        "historyAllowed": false,
+        "metrics": {
+          "subscribers": 9590000,
+          "views": 8238153241,
+          "videos": 90
+        },
+        "source": "youtube_data_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "instagram": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.instagram.com/arcticmonkeys/"
+        ],
+        "id": "1330359280",
+        "name": "Arctic Monkeys",
+        "handle": "arcticmonkeys",
+        "url": "https://www.instagram.com/arcticmonkeys/",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 7752497
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "tiktok": {
+        "status": "not_matched",
+        "metrics": null
+      },
+      "lastfm": {
+        "status": "disabled_rights",
+        "metrics": {
+          "listeners": null,
+          "scrobbles": null
+        },
+        "note": "Last.fm on hold pending commercial licensing approval (2026-12-05)"
+      }
+    },
+    "changes": {
+      "deezerFans_1d_abs": null,
+      "deezerFans_1d_pct": null,
+      "deezerFans_7d_abs": null,
+      "deezerFans_7d_pct": null,
+      "instagramFollowers_1d_abs": null,
+      "instagramFollowers_1d_pct": null,
+      "instagramFollowers_7d_abs": null,
+      "instagramFollowers_7d_pct": null
+    },
+    "comparisons": [
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 1,
+        "current": 4994653,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 7,
+        "current": 4994653,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 7752497,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 7752497,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      }
+    ],
+    "significantChanges": [],
+    "warnings": [
+      "FIRST_SNAPSHOT_OR_NO_BASELINE_IN_WINDOW"
+    ],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "artistKey": "mbid:de22adae-f8ac-414f-b653-b0162611bd60",
+    "inputIndex": 18,
+    "inputName": "Karol G",
+    "name": "KAROL G",
+    "mbid": "de22adae-f8ac-414f-b653-b0162611bd60",
+    "musicbrainzUrl": "https://musicbrainz.org/artist/de22adae-f8ac-414f-b653-b0162611bd60",
+    "matchStatus": "matched",
+    "matchMethod": "musicbrainz_name",
+    "matchConfidence": 0.9,
+    "observedAt": "2026-12-05T05:17:39.012Z",
+    "deezerFans": 3433992,
+    "youtubeSubscribers": 41700000,
+    "youtubeViews": 36141210271,
+    "youtubeVideos": 169,
+    "instagramFollowers": 70502175,
+    "tiktokFollowers": 57305073,
+    "tiktokLikes": 568002096,
+    "tiktokVideos": 178,
+    "deezerUrl": "https://www.deezer.com/artist/5297021",
+    "youtubeUrl": "https://www.youtube.com/@karolg",
+    "instagramUrl": "https://www.instagram.com/karolg/",
+    "tiktokUrl": "https://www.tiktok.com/@karolg",
+    "youtubeSubscriberPrecision": "rounded",
+    "coverage": {
+      "requested": 4,
+      "successful": 4,
+      "ambiguous": 0,
+      "notFound": 0,
+      "failed": 0
+    },
+    "coverageText": "4/4",
+    "platformStatus": {
+      "deezer": "ok",
+      "youtube": "ok",
+      "instagram": "ok",
+      "tiktok": "ok"
+    },
+    "platforms": {
+      "deezer": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.deezer.com/artist/5297021"
+        ],
+        "id": "5297021",
+        "name": "KAROL G",
+        "url": "https://www.deezer.com/artist/5297021",
+        "metrics": {
+          "fans": 3433992,
+          "albums": 78
+        },
+        "source": "deezer_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.youtube.com/channel/UCz9yS18zJGQObwUL_K-ICnw",
+          "https://www.youtube.com/channel/UCZuPJZ2kGFdlbQu1qotZaHw"
+        ],
+        "id": "UCZuPJZ2kGFdlbQu1qotZaHw",
+        "name": "KAROL G",
+        "handle": "karolg",
+        "url": "https://www.youtube.com/@karolg",
+        "subscriberPrecision": "rounded",
+        "historyAllowed": false,
+        "alternateIds": [
+          "UCz9yS18zJGQObwUL_K-ICnw"
+        ],
+        "metrics": {
+          "subscribers": 41700000,
+          "views": 36141210271,
+          "videos": 169
+        },
+        "source": "youtube_data_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "instagram": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.instagram.com/karolg/"
+        ],
+        "id": "46864839",
+        "name": "KAROL G",
+        "handle": "karolg",
+        "url": "https://www.instagram.com/karolg/",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 70502175
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "tiktok": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.tiktok.com/@karolg"
+        ],
+        "id": "158438610466201600",
+        "secUid": "MS4wLjABAAAAWtQeyLVoapTfztA1S10ZqTSazCVdlO3u8bO84LvxYTUL07tMu7zRBIv9sm9DZNzw",
+        "name": "Karol G",
+        "handle": "karolg",
+        "url": "https://www.tiktok.com/@karolg",
+        "countPrecision": "exact",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 57305073,
+          "likes": 568002096,
+          "videos": 178
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "lastfm": {
+        "status": "disabled_rights",
+        "metrics": {
+          "listeners": null,
+          "scrobbles": null
+        },
+        "note": "Last.fm on hold pending commercial licensing approval (2026-12-05)"
+      }
+    },
+    "changes": {
+      "deezerFans_1d_abs": null,
+      "deezerFans_1d_pct": null,
+      "deezerFans_7d_abs": null,
+      "deezerFans_7d_pct": null,
+      "instagramFollowers_1d_abs": null,
+      "instagramFollowers_1d_pct": null,
+      "instagramFollowers_7d_abs": null,
+      "instagramFollowers_7d_pct": null,
+      "tiktokFollowers_1d_abs": null,
+      "tiktokFollowers_1d_pct": null,
+      "tiktokFollowers_7d_abs": null,
+      "tiktokFollowers_7d_pct": null
+    },
+    "comparisons": [
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 1,
+        "current": 3433992,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 7,
+        "current": 3433992,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 70502175,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 70502175,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 57305073,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 57305073,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      }
+    ],
+    "significantChanges": [],
+    "warnings": [
+      "SAME_NAME_ARTISTS_2_ON_MUSICBRAINZ_GIVE_MBID_TO_PIN",
+      "FIRST_SNAPSHOT_OR_NO_BASELINE_IN_WINDOW"
+    ],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "artistKey": "mbid:5df62a88-cac9-490a-b62c-c7c88f4020f4",
+    "inputIndex": 17,
+    "inputName": "Doja Cat",
+    "name": "Doja Cat",
+    "mbid": "5df62a88-cac9-490a-b62c-c7c88f4020f4",
+    "musicbrainzUrl": "https://musicbrainz.org/artist/5df62a88-cac9-490a-b62c-c7c88f4020f4",
+    "matchStatus": "matched",
+    "matchMethod": "musicbrainz_name",
+    "matchConfidence": 0.9,
+    "observedAt": "2026-12-05T05:17:39.012Z",
+    "deezerFans": 2534278,
+    "youtubeSubscribers": null,
+    "youtubeViews": null,
+    "youtubeVideos": null,
+    "instagramFollowers": 24512229,
+    "tiktokFollowers": 29784941,
+    "tiktokLikes": 178820798,
+    "tiktokVideos": 237,
+    "deezerUrl": "https://www.deezer.com/artist/5578942",
+    "youtubeUrl": null,
+    "instagramUrl": "https://www.instagram.com/dojacat/",
+    "tiktokUrl": "https://www.tiktok.com/@dojacat",
+    "youtubeSubscriberPrecision": null,
+    "coverage": {
+      "requested": 4,
+      "successful": 3,
+      "ambiguous": 0,
+      "notFound": 1,
+      "failed": 0
+    },
+    "coverageText": "3/4",
+    "platformStatus": {
+      "deezer": "ok",
+      "youtube": "not_matched",
+      "instagram": "ok",
+      "tiktok": "ok"
+    },
+    "platforms": {
+      "deezer": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.deezer.com/artist/293218361",
+          "https://www.deezer.com/artist/5578942"
+        ],
+        "id": "5578942",
+        "name": "Doja Cat",
+        "url": "https://www.deezer.com/artist/5578942",
+        "alternateIds": [
+          "293218361"
+        ],
+        "metrics": {
+          "fans": 2534278,
+          "albums": 56
+        },
+        "source": "deezer_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "youtube": {
+        "status": "not_matched",
+        "metrics": null
+      },
+      "instagram": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.instagram.com/dojacat/"
+        ],
+        "id": "46335750",
+        "name": "Doja Cat",
+        "handle": "dojacat",
+        "url": "https://www.instagram.com/dojacat/",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 24512229
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "tiktok": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.tiktok.com/@dojacat"
+        ],
+        "id": "6656913964248088581",
+        "secUid": "MS4wLjABAAAAXvlb5a78QwIAZegmnfJnnKGC2ZfXaC672rP7_PwtVK8lPgqC1O-Qh13yqOB9xqhI",
+        "name": "Doja Cat",
+        "handle": "dojacat",
+        "url": "https://www.tiktok.com/@dojacat",
+        "countPrecision": "exact",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 29784941,
+          "likes": 178820798,
+          "videos": 237
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "lastfm": {
+        "status": "disabled_rights",
+        "metrics": {
+          "listeners": null,
+          "scrobbles": null
+        },
+        "note": "Last.fm on hold pending commercial licensing approval (2026-12-05)"
+      }
+    },
+    "changes": {
+      "deezerFans_1d_abs": null,
+      "deezerFans_1d_pct": null,
+      "deezerFans_7d_abs": null,
+      "deezerFans_7d_pct": null,
+      "instagramFollowers_1d_abs": null,
+      "instagramFollowers_1d_pct": null,
+      "instagramFollowers_7d_abs": null,
+      "instagramFollowers_7d_pct": null,
+      "tiktokFollowers_1d_abs": null,
+      "tiktokFollowers_1d_pct": null,
+      "tiktokFollowers_7d_abs": null,
+      "tiktokFollowers_7d_pct": null
+    },
+    "comparisons": [
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 1,
+        "current": 2534278,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 7,
+        "current": 2534278,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 24512229,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 24512229,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 29784941,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 29784941,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      }
+    ],
+    "significantChanges": [],
+    "warnings": [
+      "FIRST_SNAPSHOT_OR_NO_BASELINE_IN_WINDOW"
+    ],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "artistKey": "mbid:7eb1ce54-a355-41f9-8d68-e018b096d427",
+    "inputIndex": 10,
+    "inputName": "Harry Styles",
+    "name": "Harry Styles",
+    "mbid": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+    "musicbrainzUrl": "https://musicbrainz.org/artist/7eb1ce54-a355-41f9-8d68-e018b096d427",
+    "matchStatus": "matched",
+    "matchMethod": "musicbrainz_name",
+    "matchConfidence": 0.9,
+    "observedAt": "2026-12-05T05:17:39.012Z",
+    "deezerFans": 2230113,
+    "youtubeSubscribers": 2990000,
+    "youtubeViews": 6362442527,
+    "youtubeVideos": 84,
+    "instagramFollowers": 45413158,
+    "tiktokFollowers": null,
+    "tiktokLikes": null,
+    "tiktokVideos": null,
+    "deezerUrl": "https://www.deezer.com/artist/5313805",
+    "youtubeUrl": "https://www.youtube.com/@harrystylesvevo",
+    "instagramUrl": "https://www.instagram.com/harrystyles/",
+    "tiktokUrl": null,
+    "youtubeSubscriberPrecision": "rounded",
+    "coverage": {
+      "requested": 4,
+      "successful": 3,
+      "ambiguous": 0,
+      "notFound": 1,
+      "failed": 0
+    },
+    "coverageText": "3/4",
+    "platformStatus": {
+      "deezer": "ok",
+      "youtube": "ok",
+      "instagram": "ok",
+      "tiktok": "not_matched"
+    },
+    "platforms": {
+      "deezer": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.deezer.com/artist/5313805"
+        ],
+        "id": "5313805",
+        "name": "Harry Styles",
+        "url": "https://www.deezer.com/artist/5313805",
+        "metrics": {
+          "fans": 2230113,
+          "albums": 7
+        },
+        "source": "deezer_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.youtube.com/channel/UCbOCbp5gXL8jigIBZLqMPrw"
+        ],
+        "id": "UCbOCbp5gXL8jigIBZLqMPrw",
+        "name": "HarryStylesVEVO",
+        "handle": "harrystylesvevo",
+        "url": "https://www.youtube.com/@harrystylesvevo",
+        "subscriberPrecision": "rounded",
+        "historyAllowed": false,
+        "metrics": {
+          "subscribers": 2990000,
+          "views": 6362442527,
+          "videos": 84
+        },
+        "source": "youtube_data_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "instagram": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.instagram.com/harrystyles/"
+        ],
+        "id": "144605776",
+        "name": null,
+        "handle": "harrystyles",
+        "url": "https://www.instagram.com/harrystyles/",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 45413158
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "tiktok": {
+        "status": "not_matched",
+        "metrics": null
+      },
+      "lastfm": {
+        "status": "disabled_rights",
+        "metrics": {
+          "listeners": null,
+          "scrobbles": null
+        },
+        "note": "Last.fm on hold pending commercial licensing approval (2026-12-05)"
+      }
+    },
+    "changes": {
+      "deezerFans_1d_abs": null,
+      "deezerFans_1d_pct": null,
+      "deezerFans_7d_abs": null,
+      "deezerFans_7d_pct": null,
+      "instagramFollowers_1d_abs": null,
+      "instagramFollowers_1d_pct": null,
+      "instagramFollowers_7d_abs": null,
+      "instagramFollowers_7d_pct": null
+    },
+    "comparisons": [
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 1,
+        "current": 2230113,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 7,
+        "current": 2230113,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 45413158,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 45413158,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      }
+    ],
+    "significantChanges": [],
+    "warnings": [
+      "FIRST_SNAPSHOT_OR_NO_BASELINE_IN_WINDOW"
+    ],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "artistKey": "mbid:6925db17-f35e-42f3-a4eb-84ee6bf5d4b0",
+    "inputIndex": 7,
+    "inputName": "Olivia Rodrigo",
+    "name": "Olivia Rodrigo",
+    "mbid": "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0",
+    "musicbrainzUrl": "https://musicbrainz.org/artist/6925db17-f35e-42f3-a4eb-84ee6bf5d4b0",
+    "matchStatus": "matched",
+    "matchMethod": "musicbrainz_name",
+    "matchConfidence": 0.9,
+    "observedAt": "2026-12-05T05:17:39.012Z",
+    "deezerFans": 1873788,
+    "youtubeSubscribers": 17000000,
+    "youtubeViews": 8002867508,
+    "youtubeVideos": 140,
+    "instagramFollowers": 42768964,
+    "tiktokFollowers": null,
+    "tiktokLikes": null,
+    "tiktokVideos": null,
+    "deezerUrl": "https://www.deezer.com/artist/11152580",
+    "youtubeUrl": "https://www.youtube.com/@oliviarodrigo",
+    "instagramUrl": "https://www.instagram.com/oliviarodrigo/",
+    "tiktokUrl": null,
+    "youtubeSubscriberPrecision": "rounded",
+    "coverage": {
+      "requested": 4,
+      "successful": 3,
+      "ambiguous": 0,
+      "notFound": 1,
+      "failed": 0
+    },
+    "coverageText": "3/4",
+    "platformStatus": {
+      "deezer": "ok",
+      "youtube": "ok",
+      "instagram": "ok",
+      "tiktok": "not_matched"
+    },
+    "platforms": {
+      "deezer": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.deezer.com/artist/11152580",
+          "https://www.deezer.com/artist/137762332"
+        ],
+        "id": "11152580",
+        "name": "Olivia Rodrigo",
+        "url": "https://www.deezer.com/artist/11152580",
+        "alternateIds": [
+          "137762332"
+        ],
+        "metrics": {
+          "fans": 1873788,
+          "albums": 31
+        },
+        "source": "deezer_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.youtube.com/channel/UCy3zgWom-5AGypGX_FVTKpg"
+        ],
+        "id": "UCy3zgWom-5AGypGX_FVTKpg",
+        "name": "Olivia Rodrigo",
+        "handle": "oliviarodrigo",
+        "url": "https://www.youtube.com/@oliviarodrigo",
+        "subscriberPrecision": "rounded",
+        "historyAllowed": false,
+        "metrics": {
+          "subscribers": 17000000,
+          "views": 8002867508,
+          "videos": 140
+        },
+        "source": "youtube_data_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "instagram": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.instagram.com/oliviarodrigo/"
+        ],
+        "id": "1625608507",
+        "name": "Olivia Rodrigo",
+        "handle": "oliviarodrigo",
+        "url": "https://www.instagram.com/oliviarodrigo/",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 42768964
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "tiktok": {
+        "status": "not_matched",
+        "metrics": null
+      },
+      "lastfm": {
+        "status": "disabled_rights",
+        "metrics": {
+          "listeners": null,
+          "scrobbles": null
+        },
+        "note": "Last.fm on hold pending commercial licensing approval (2026-12-05)"
+      }
+    },
+    "changes": {
+      "deezerFans_1d_abs": null,
+      "deezerFans_1d_pct": null,
+      "deezerFans_7d_abs": null,
+      "deezerFans_7d_pct": null,
+      "instagramFollowers_1d_abs": null,
+      "instagramFollowers_1d_pct": null,
+      "instagramFollowers_7d_abs": null,
+      "instagramFollowers_7d_pct": null
+    },
+    "comparisons": [
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 1,
+        "current": 1873788,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 7,
+        "current": 1873788,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 42768964,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 42768964,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      }
+    ],
+    "significantChanges": [],
+    "warnings": [
+      "FIRST_SNAPSHOT_OR_NO_BASELINE_IN_WINDOW"
+    ],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "artistKey": "mbid:1882fe91-cdd9-49c9-9956-8e06a3810bd4",
+    "inputIndex": 13,
+    "inputName": "Sabrina Carpenter",
+    "name": "Sabrina Carpenter",
+    "mbid": "1882fe91-cdd9-49c9-9956-8e06a3810bd4",
+    "musicbrainzUrl": "https://musicbrainz.org/artist/1882fe91-cdd9-49c9-9956-8e06a3810bd4",
+    "matchStatus": "matched",
+    "matchMethod": "musicbrainz_name",
+    "matchConfidence": 0.9,
+    "observedAt": "2026-12-05T05:17:39.012Z",
+    "deezerFans": 1853292,
+    "youtubeSubscribers": 13700000,
+    "youtubeViews": 7495298056,
+    "youtubeVideos": 199,
+    "instagramFollowers": 51002658,
+    "tiktokFollowers": 38246962,
+    "tiktokLikes": 587112276,
+    "tiktokVideos": 269,
+    "deezerUrl": "https://www.deezer.com/artist/1176900",
+    "youtubeUrl": "https://www.youtube.com/@sabrinacarpenter",
+    "instagramUrl": "https://www.instagram.com/sabrinacarpenter/",
+    "tiktokUrl": "https://www.tiktok.com/@sabrinacarpenter",
+    "youtubeSubscriberPrecision": "rounded",
+    "coverage": {
+      "requested": 4,
+      "successful": 4,
+      "ambiguous": 0,
+      "notFound": 0,
+      "failed": 0
+    },
+    "coverageText": "4/4",
+    "platformStatus": {
+      "deezer": "ok",
+      "youtube": "ok",
+      "instagram": "ok",
+      "tiktok": "ok"
+    },
+    "platforms": {
+      "deezer": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.deezer.com/artist/1176900"
+        ],
+        "id": "1176900",
+        "name": "Sabrina Carpenter",
+        "url": "https://www.deezer.com/artist/1176900",
+        "metrics": {
+          "fans": 1853292,
+          "albums": 59
+        },
+        "source": "deezer_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.youtube.com/channel/UCPKWE1H6xhxwPlqUlKgHb_w"
+        ],
+        "id": "UCPKWE1H6xhxwPlqUlKgHb_w",
+        "name": "Sabrina Carpenter",
+        "handle": "sabrinacarpenter",
+        "url": "https://www.youtube.com/@sabrinacarpenter",
+        "subscriberPrecision": "rounded",
+        "historyAllowed": false,
+        "metrics": {
+          "subscribers": 13700000,
+          "views": 7495298056,
+          "videos": 199
+        },
+        "source": "youtube_data_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "instagram": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.instagram.com/sabrinacarpenter/"
+        ],
+        "id": "8713286",
+        "name": "Sabrina Carpenter",
+        "handle": "sabrinacarpenter",
+        "url": "https://www.instagram.com/sabrinacarpenter/",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 51002658
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "tiktok": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.tiktok.com/@sabrinacarpenter"
+        ],
+        "id": "121078843527806976",
+        "secUid": "MS4wLjABAAAAUqU7ppxosfPbVUriHjyccMAY9Zv7IK-tvfSCyGewY1cNYzNAjFW00wjOe9vMnpda",
+        "name": "Sabrina Carpenter",
+        "handle": "sabrinacarpenter",
+        "url": "https://www.tiktok.com/@sabrinacarpenter",
+        "countPrecision": "exact",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 38246962,
+          "likes": 587112276,
+          "videos": 269
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "lastfm": {
+        "status": "disabled_rights",
+        "metrics": {
+          "listeners": null,
+          "scrobbles": null
+        },
+        "note": "Last.fm on hold pending commercial licensing approval (2026-12-05)"
+      }
+    },
+    "changes": {
+      "deezerFans_1d_abs": null,
+      "deezerFans_1d_pct": null,
+      "deezerFans_7d_abs": null,
+      "deezerFans_7d_pct": null,
+      "instagramFollowers_1d_abs": null,
+      "instagramFollowers_1d_pct": null,
+      "instagramFollowers_7d_abs": null,
+      "instagramFollowers_7d_pct": null,
+      "tiktokFollowers_1d_abs": null,
+      "tiktokFollowers_1d_pct": null,
+      "tiktokFollowers_7d_abs": null,
+      "tiktokFollowers_7d_pct": null
+    },
+    "comparisons": [
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 1,
+        "current": 1853292,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 7,
+        "current": 1853292,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 51002658,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 51002658,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 38246962,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 38246962,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      }
+    ],
+    "significantChanges": [],
+    "warnings": [
+      "FIRST_SNAPSHOT_OR_NO_BASELINE_IN_WINDOW"
+    ],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "artistKey": "mbid:25f3abd9-63b5-471a-bd25-feb9672dfa11",
+    "inputIndex": 9,
+    "inputName": "Rosalía",
+    "name": "ROSALÍA",
+    "mbid": "25f3abd9-63b5-471a-bd25-feb9672dfa11",
+    "musicbrainzUrl": "https://musicbrainz.org/artist/25f3abd9-63b5-471a-bd25-feb9672dfa11",
+    "matchStatus": "matched",
+    "matchMethod": "musicbrainz_name",
+    "matchConfidence": 0.9,
+    "observedAt": "2026-12-05T05:17:39.012Z",
+    "deezerFans": 1075145,
+    "youtubeSubscribers": 12300000,
+    "youtubeViews": 7688608289,
+    "youtubeVideos": 38,
+    "instagramFollowers": 27769450,
+    "tiktokFollowers": 32780905,
+    "tiktokLikes": 429904253,
+    "tiktokVideos": 237,
+    "deezerUrl": "https://www.deezer.com/artist/554792",
+    "youtubeUrl": "https://www.youtube.com/@rosalia",
+    "instagramUrl": "https://www.instagram.com/rosalia.vt/",
+    "tiktokUrl": "https://www.tiktok.com/@rosalia",
+    "youtubeSubscriberPrecision": "rounded",
+    "coverage": {
+      "requested": 4,
+      "successful": 4,
+      "ambiguous": 0,
+      "notFound": 0,
+      "failed": 0
+    },
+    "coverageText": "4/4",
+    "platformStatus": {
+      "deezer": "ok",
+      "youtube": "ok",
+      "instagram": "ok",
+      "tiktok": "ok"
+    },
+    "platforms": {
+      "deezer": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.deezer.com/artist/554792"
+        ],
+        "id": "554792",
+        "name": "ROSALÍA",
+        "url": "https://www.deezer.com/artist/554792",
+        "metrics": {
+          "fans": 1075145,
+          "albums": 37
+        },
+        "source": "deezer_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "youtube": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.youtube.com/channel/UCQt9awGIFZeldFsATZNeJag",
+          "https://www.youtube.com/channel/UCy2bCk5KnIfjmWYFHMZcd5w"
+        ],
+        "id": "UCQt9awGIFZeldFsATZNeJag",
+        "name": "ROSALÍA",
+        "handle": "rosalia",
+        "url": "https://www.youtube.com/@rosalia",
+        "subscriberPrecision": "rounded",
+        "historyAllowed": false,
+        "alternateIds": [
+          "UCy2bCk5KnIfjmWYFHMZcd5w"
+        ],
+        "metrics": {
+          "subscribers": 12300000,
+          "views": 7688608289,
+          "videos": 38
+        },
+        "source": "youtube_data_api",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "instagram": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.instagram.com/rosalia.vt/"
+        ],
+        "id": "544821456",
+        "name": "LA ROSALÍA",
+        "handle": "rosalia.vt",
+        "url": "https://www.instagram.com/rosalia.vt/",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 27769450
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "tiktok": {
+        "status": "ok",
+        "matchMethod": "musicbrainz_relation",
+        "matchConfidence": 0.9,
+        "evidence": [
+          "https://www.tiktok.com/@rosalia"
+        ],
+        "id": "6531081683746165760",
+        "secUid": "MS4wLjABAAAAKxXMUvcQ2Eo_vVxLn554nbLCdsrBKtxlu_FVhnG8TX92Zo2EezMi3FA0iQ7LJZzq",
+        "name": "La Rosalia",
+        "handle": "rosalia",
+        "url": "https://www.tiktok.com/@rosalia",
+        "countPrecision": "exact",
+        "verified": true,
+        "private": false,
+        "metrics": {
+          "followers": 32780905,
+          "likes": 429904253,
+          "videos": 237
+        },
+        "source": "tikhub",
+        "observedAt": "2026-12-05T05:17:39.012Z"
+      },
+      "lastfm": {
+        "status": "disabled_rights",
+        "metrics": {
+          "listeners": null,
+          "scrobbles": null
+        },
+        "note": "Last.fm on hold pending commercial licensing approval (2026-12-05)"
+      }
+    },
+    "changes": {
+      "deezerFans_1d_abs": null,
+      "deezerFans_1d_pct": null,
+      "deezerFans_7d_abs": null,
+      "deezerFans_7d_pct": null,
+      "instagramFollowers_1d_abs": null,
+      "instagramFollowers_1d_pct": null,
+      "instagramFollowers_7d_abs": null,
+      "instagramFollowers_7d_pct": null,
+      "tiktokFollowers_1d_abs": null,
+      "tiktokFollowers_1d_pct": null,
+      "tiktokFollowers_7d_abs": null,
+      "tiktokFollowers_7d_pct": null
+    },
+    "comparisons": [
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 1,
+        "current": 1075145,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "deezer",
+        "metric": "fans",
+        "windowDays": 7,
+        "current": 1075145,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 27769450,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "instagram",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 27769450,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 1,
+        "current": 32780905,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      },
+      {
+        "platform": "tiktok",
+        "metric": "followers",
+        "windowDays": 7,
+        "current": 32780905,
+        "baseline": null,
+        "baselineAt": null,
+        "elapsedDays": null,
+        "absolute": null,
+        "percent": null,
+        "status": "no_baseline"
+      }
+    ],
+    "significantChanges": [],
+    "warnings": [
+      "SAME_NAME_ARTISTS_4_ON_MUSICBRAINZ_GIVE_MBID_TO_PIN",
+      "FIRST_SNAPSHOT_OR_NO_BASELINE_IN_WINDOW"
+    ],
+    "billable": true
+  }
+]
